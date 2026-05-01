@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Flask MVC con MySQL
 
 Aplicación de ejemplo en Flask usando el patrón MVC, con carpetas `repositories` y `services`.
