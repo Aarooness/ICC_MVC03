@@ -1,0 +1,134 @@
+body {
+    background: #f7f8fb;
+    color: #202124;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #0b3d91;
+    color: #ffffff;
+    padding: 16px 0;
+}
+
+.container {
+    width: min(100%, 960px);
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+h1, h2 {
+    margin: 0 0 16px;
+}
+
+nav a {
+    color: #ffffff;
+    margin-right: 16px;
+    text-decoration: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    background: #ffffff;
+}
+
+thead {
+    background: #eef2ff;
+}
+
+th, td {
+    padding: 12px 10px;
+    border: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: #f6f8ff;
+}
+
+button, .button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background: #0b3d91;
+}
+
+.button.secondary {
+    background: #6c757d;
+}
+
+.button.danger {
+    background: #d04545;
+}
+
+.button.small {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+}
+
+.form-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.actions {
+    margin-top: 18px;
+    display: flex;
+    gap: 10px;
+}
+
+.messages {
+    margin-bottom: 18px;
+}
+
+.message {
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.message.success {
+    background: #e6ffed;
+    color: #1f6f3d;
+}
+
+.message.danger {
+    background: #ffe3e3;
+    color: #861d23;
+}
+
+.inline-form {
+    display: inline-block;
+    margin: 0;
+}

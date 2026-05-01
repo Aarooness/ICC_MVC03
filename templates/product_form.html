@@ -1,0 +1,23 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<h2>{{ action }} producto</h2>
+<form action="" method="post" class="form-card">
+    <label for="nombre">Nombre</label>
+    <input id="nombre" name="nombre" type="text" required value="{{ product.nombre or '' }}">
+
+    <label for="descripcion">Descripción</label>
+    <textarea id="descripcion" name="descripcion">{{ product.descripcion or '' }}</textarea>
+
+    <label for="precio">Precio</label>
+    <input id="precio" name="precio" type="number" step="0.01" required value="{{ product.precio or 0 }}">
+
+    <label for="stock">Stock</label>
+    <input id="stock" name="stock" type="number" required value="{{ product.stock or 0 }}">
+
+    <div class="actions">
+        <button class="button primary" type="submit">{{ action }}</button>
+        <a class="button secondary" href="/">Cancelar</a>
+    </div>
+</form>
+{% endblock %}
